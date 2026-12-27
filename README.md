@@ -1,5 +1,5 @@
 # Hands-On-Prompt-Engineering-Book
-The official repo for [Hands-On Prompt Engineering: Building LLM Applications with Prompt Engineering](https://youssefhosni.gumroad.com/l/xsmguv?layout=profile) Book
+The official repo for [Hands-On Prompt Engineering: Building LLM Applications with Prompt Engineering](https://todatabeyond.com/books/prompt-engineering-2-agents-skills-and-loops) Book
 
 > **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. The site has the book [Prompt Engineering 2.0: Agents, Skills, and Loops](https://todatabeyond.com/books/prompt-engineering-2-agents-skills-and-loops), and many of the articles listed below can also be read there.
 
